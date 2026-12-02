@@ -36,11 +36,6 @@ terraform {
       version = "~> 4.0"
     }
     # tflint-ignore: terraform_unused_required_providers
-    modtm = {
-      source  = "Azure/modtm"
-      version = "~> 0.3"
-    }
-    # tflint-ignore: terraform_unused_required_providers
     null = {
       source  = "hashicorp/null"
       version = ">= 3.2, < 4.0"
@@ -99,8 +94,6 @@ The following requirements are needed by this module:
 - <a name="requirement_azuread"></a> [azuread](#requirement\_azuread) (>= 3.0, < 4.0)
 
 - <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) (~> 4.0)
-
-- <a name="requirement_modtm"></a> [modtm](#requirement\_modtm) (~> 0.3)
 
 - <a name="requirement_null"></a> [null](#requirement\_null) (>= 3.2, < 4.0)
 

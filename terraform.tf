@@ -17,19 +17,9 @@ terraform {
       source  = "hashicorp/azurerm"
       version = "~> 4.0"
     }
-    # tflint-ignore: terraform_unused_required_providers
-    modtm = {
-      source  = "Azure/modtm"
-      version = "~> 0.3"
-    }
     null = {
       source  = "hashicorp/null"
       version = ">= 3.2, < 4.0"
-    }
-    # tflint-ignore: terraform_unused_required_providers
-    random = {
-      source  = "hashicorp/random"
-      version = ">= 3.6, < 4.0"
     }
     time = {
       source  = "hashicorp/time"
