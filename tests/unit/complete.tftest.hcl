@@ -27,8 +27,6 @@ mock_provider "azurerm" {
   }
 }
 
-mock_provider "modtm" {}
-
 mock_provider "null" {}
 
 mock_provider "random" {}
@@ -49,7 +47,6 @@ run "setup" {
     azapi   = azapi
     azuread = azuread
     azurerm = azurerm
-    modtm   = modtm
     null    = null
     random  = random
     time    = time

@@ -7,11 +7,11 @@
 
 module "key_vault" {
   source  = "Azure/avm-res-keyvault-vault/azurerm"
-  version = "0.11.0"
+  version = "0.13.2"
 
   location                       = azurerm_resource_group.this.location
   name                           = local.key_vault_name
-  resource_group_name            = azurerm_resource_group.this.name
+  parent_id                      = azurerm_resource_group.this.id
   tenant_id                      = local.tenant_id
   enable_telemetry               = var.enable_telemetry
   legacy_access_policies_enabled = !var.key_vault_enable_rbac
