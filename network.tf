@@ -52,6 +52,7 @@ module "private_dns_sql" {
   domain_name      = "privatelink.database.windows.net"
   parent_id        = azurerm_resource_group.this.id
   enable_telemetry = var.enable_telemetry
+  location         = azurerm_resource_group.this.location
   tags             = var.tags
   virtual_network_links = {
     sql_link = {
@@ -69,6 +70,7 @@ module "private_dns_kv" {
   domain_name      = "privatelink.vaultcore.azure.net"
   parent_id        = azurerm_resource_group.this.id
   enable_telemetry = var.enable_telemetry
+  location         = azurerm_resource_group.this.location
   tags             = var.tags
   virtual_network_links = {
     kv_link = {
